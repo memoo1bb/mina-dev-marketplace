@@ -1,0 +1,10 @@
+{
+  "name": "mina-dev",
+  "description": "6 coding subagents only (system-architect, rust-rtk, code-reviewer, debugger, rtk-testing-specialist, technical-writer). Pair with the dev-workflow skill uploaded to your account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mina Makram"
+  },
+  "license": "MIT (modules keep their own licenses)",
+  "keywords": []
+}
