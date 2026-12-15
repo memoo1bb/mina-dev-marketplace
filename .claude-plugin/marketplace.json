@@ -1,0 +1,16 @@
+{
+  "name": "mina-toolkit",
+  "description": "Mina's coding subagents (mina-dev)",
+  "owner": {
+    "name": "Mina Makram"
+  },
+  "plugins": [
+    {
+      "name": "mina-dev",
+      "description": "6 coding subagents only (system-architect, rust-rtk, code-reviewer, debugger, rtk-testing-specialist, technical-writer). Pair with the dev-workflow skill.",
+      "version": "1.0.0",
+      "source": "./plugins/mina-dev",
+      "category": "productivity"
+    }
+  ]
+}
